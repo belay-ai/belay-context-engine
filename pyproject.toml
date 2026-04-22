@@ -65,8 +65,10 @@ dev = [
 
 [project.urls]
 Homepage = "https://getbelay.ai"
-Repository = "https://github.com/anchorpoint-consulting/belay-context-engine"
-"Bug Tracker" = "https://github.com/anchorpoint-consulting/belay-context-engine/issues"
+Repository = "https://github.com/belay-ai/belay-context-engine"
+"Bug Tracker" = "https://github.com/belay-ai/belay-context-engine/issues"
+Changelog = "https://github.com/belay-ai/belay-context-engine/blob/main/CHANGELOG.md"
+Documentation = "https://github.com/belay-ai/belay-context-engine/blob/main/PROTOCOL.md"
 
 [tool.hatch.build.targets.wheel]
 packages = ["src/belay_context_engine"]
